@@ -34,7 +34,8 @@ const forgotSchema = z.object({
 const Landing = () => {
   const { session, loading, signInWithGoogle, signInWithEmail, signUpWithEmail, resetPassword } = useAuth();
   const [searchParams] = useSearchParams();
-  const inviteToken = searchParams.get("invite");
+  //const inviteToken = searchParams.get("invite");
+  const inviteToken = "signup";
 
   const [view, setView] = useState<View>(inviteToken ? "signup" : "login");
   const [signingIn, setSigningIn] = useState(false);
@@ -55,7 +56,7 @@ const Landing = () => {
 
   // Fetch invite data when token present
   useEffect(() => {
-    if (!inviteToken) return;
+    // if (!inviteToken) return;
     (async () => {
       try {
         const { data } = await supabase

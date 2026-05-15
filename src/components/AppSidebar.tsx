@@ -170,12 +170,12 @@ export function AppSidebar() {
               <User className="mr-2 h-4 w-4" />
               Perfil
             </DropdownMenuItem>
-            {(isAdminOrOwner || isMentor) && (
+            {/* {(isAdminOrOwner || isMentor) && ( */}
               <DropdownMenuItem onClick={() => navigate("/configuracoes")} className="cursor-pointer">
                 <Settings className="mr-2 h-4 w-4" />
                 Configurações
               </DropdownMenuItem>
-            )}
+            {/* )} */}
             <DropdownMenuSeparator />
             <DropdownMenuItem onClick={signOut} className="cursor-pointer text-destructive focus:text-destructive">
               <LogOut className="mr-2 h-4 w-4" />
