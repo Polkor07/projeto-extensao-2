@@ -25,7 +25,7 @@ export function ProtectedRoute({ children }: { children: React.ReactNode }) {
     return <Navigate to="/" replace />;
   }
 
-  if (!isBlocked) {
+  if (isBlocked) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center bg-background px-4 text-center gap-4">
         <ShieldX className="h-12 w-12 text-destructive" />
