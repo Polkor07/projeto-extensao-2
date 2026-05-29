@@ -216,7 +216,15 @@ export type Database = {
           title?: string
           training_id?: string
         }
-        Relationships: []
+        Relationships: [
+          {
+            foreignKeyName: "live_sessions_training_id_fkey"
+            columns: ["training_id"]
+            isOneToOne: false
+            referencedRelation: "trainings"
+            referencedColumns: ["id"]
+          },
+        ]
       }
       plaza_posts: {
         Row: {
